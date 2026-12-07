@@ -9,10 +9,10 @@ Mobile Engineering Lead with 12+ years in team-lead roles. I have led teams of 4
 | Product | What it is | Stack | Status |
 |---|---|---|---|
 | **ARreeloo** | On-device AI video & photo editor | Flutter + native Swift / Kotlin, Metal, OpenGL ES, Vision, Core ML, ARKit, ARCore | Live — [App Store](https://apps.apple.com/app/id6818743135) · [Google Play](https://play.google.com/store/apps/details?id=com.arreeloo.app) |
-| **ChihChi** | Learning games for kids in 22 languages | Native SwiftUI / SpriteKit / ARKit app + Flutter port | In progress — [site](https://chandrashekharnh.github.io/chihchi-site) · [Flutter code](https://github.com/chandrashekharNH/ChihChi-Flutter) |
+| **ChihChi** | Learning games for kids in 22 languages | Native SwiftUI / SpriteKit / ARKit app + Flutter port | In progress — [site](https://chandrashekharnh.github.io/chihchi-site) |
 | **Oorfest** | Free events in your city | Flutter, Riverpod, Supabase, PostGIS | In progress |
 
-The ARreeloo and Oorfest source code is private. I'm happy to walk through the architecture and code in an interview.
+The product source code is private (commercial apps). I'm happy to walk through the architecture and code in an interview.
 
 ## Skills
 
